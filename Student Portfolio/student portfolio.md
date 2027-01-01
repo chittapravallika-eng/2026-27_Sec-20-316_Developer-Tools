@@ -1,4 +1,3 @@
-This is the expected output of the **Student Portfolio** code I sent earlier.
 
 # **Student Portfolio**
 
@@ -19,4 +18,3 @@ I am learning Python, Web Development and Artificial Intelligence.
 
 For project-related queries, feel free to connect through GitHub.
 
-**Result:** Student Portfolio webpage displayed successfully with a dark background and four sections.
